@@ -1,0 +1,11 @@
+build/
+install/
+log/
+*.bag
+*.db3
+*.mcap
+.DS_Store
+*.tmp
+*.backup*
+__pycache__/
+*.zip
